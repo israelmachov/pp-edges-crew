@@ -1,0 +1,5 @@
+crewai
+python-dotenv
+pandas
+requests
+nba_api
